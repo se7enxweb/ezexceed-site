@@ -7,6 +7,8 @@
 
     <metadata>
         <name>eZ Exceed site</name>
+        <version>0.0.0.1</version>
+        <status>community</status>
     </metadata>
 
     <dependencies>
